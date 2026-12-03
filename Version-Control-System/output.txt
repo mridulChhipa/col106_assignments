@@ -1,0 +1,83 @@
+Created file: file1 with version 0 (snapshot)
+Created file: file2 with version 0 (snapshot)
+Created file: file3 with version 0 (snapshot)
+Created file: file4 with version 0 (snapshot)
+Created file: file5 with version 0 (snapshot)
+Unknown command: 
+Unknown command: #
+Error: File already exists.
+Error: File does not exist.
+Error: No content provided.
+Error: No content provided.
+Provide a message to commit a snapshot.
+[file3] Version [999] does not exist
+[file3] Already at root version. Cannot rollback further.
+Unknown command: RECENT
+Unknown command: BIGGEST
+[file1] INSERTED to new version: [1]
+[file1]: Snapshotted version: [1].
+[file1] INSERTED to new version: [2]
+[file1]: Snapshotted version: [2].
+[file1] INSERTED to new version: [3]
+[file1] Rollback to [1] successful
+[file1] INSERTED to new version: [4]
+[file1]: Snapshotted version: [4].
+[file1] INSERTED to new version: [5]
+[file1] Rollback to [2] successful
+[file1] INSERTED to new version: [6]
+[file2] INSERTED to new version: [1]
+[file2] INSERTED to recent version: [1]
+[file2]: Snapshotted version: [1].
+[file2] INSERTED to new version: [2]
+[file2] Rollback to [1] successful
+[file2] INSERTED to new version: [3]
+[file2]: Snapshotted version: [3].
+[file2] INSERTED to new version: [4]
+[file2] Rollback to [0] successful
+[file2] INSERTED to new version: [5]
+[file3] INSERTED to new version: [1]
+[file3]: Snapshotted version: [1].
+[file3] INSERTED to new version: [2]
+[file3] INSERTED to recent version: [2]
+[file3]: Snapshotted version: [2].
+[file3] Rollback to [1] successful
+[file3] INSERTED to new version: [3]
+[file3]: Snapshotted version: [3].
+[file3] INSERTED to new version: [4]
+[file3] Rollback to [0] successful
+[file3] INSERTED to new version: [5]
+[file4] INSERTED to new version: [1]
+[file4] INSERTED to recent version: [1]
+[file4]: Snapshotted version: [1].
+[file4] INSERTED to new version: [2]
+[file4] Rollback to [0] successful
+[file4] INSERTED to new version: [3]
+[file4]: Snapshotted version: [3].
+[file4] INSERTED to new version: [4]
+[file4] Rollback to [1] successful
+[file4] INSERTED to new version: [5]
+[file5] INSERTED to new version: [1]
+[file5]: Snapshotted version: [1].
+[file5] INSERTED to new version: [2]
+[file5] INSERTED to recent version: [2]
+[file5]: Snapshotted version: [2].
+[file5] Rollback to [1] successful
+[file5] INSERTED to new version: [3]
+[file5]: Snapshotted version: [3].
+[file5] INSERTED to new version: [4]
+[file5] Rollback to [0] successful
+[file5] INSERTED to new version: [5]
+
+The [5] recent files: 
+file1 -> Thu Sep 11 21:08:38 2025
+file5 -> Thu Sep 11 21:08:38 2025
+file4 -> Thu Sep 11 21:08:38 2025
+file3 -> Thu Sep 11 21:08:38 2025
+file2 -> Thu Sep 11 21:08:38 2025
+
+The [5] biggest trees:
+file1 -> 7 versions
+file5 -> 6 versions
+file4 -> 6 versions
+file3 -> 6 versions
+file2 -> 6 versions
